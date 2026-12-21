@@ -1,0 +1,15 @@
+The Omaha–Lincoln basemap uses OpenStreetMap data © OpenStreetMap contributors,
+available under the Open Data Commons Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Vector tiles follow the OpenMapTiles schema and were extracted from the
+December 14, 2026 OpenFreeMap snapshot.
+https://openmaptiles.org/
+https://openfreemap.org/
+
+The bundled Noto Sans label glyphs are distributed under the SIL Open Font
+License. See fonts/OFL-NotoSans.txt.
+
+The optional online satellite layer uses Esri World Imagery and its providers.
+https://doc.arcgis.com/en/data-appliance/latest/imagery-elevation/world-imagery.htm
